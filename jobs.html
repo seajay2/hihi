@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подработка — hihi</title>
+  <meta name="description" content="hihi — учебный маркетплейс для студентов: репетиторы, материалы, экзамены, услуги и подработка.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="jobs">
+  <div class="page-shell">
+    
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="hihi home"><div>hihi<small></small></div></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="tutors.html" data-page="tutors">Репетиторы</a>
+      <a href="orders.html" data-page="orders">Заказы</a>
+      <a href="materials.html" data-page="materials">Материалы</a>
+      <a href="exams.html" data-page="exams">Экзамены</a>
+      <a href="jobs.html" data-page="jobs">Подработка</a>
+      <a href="about.html" data-page="about">О платформе</a>
+    </nav>
+    <div class="header-actions">
+      <span class="user-pill" data-user-pill></span>
+      <button class="btn btn-soft" data-open="login" data-login>Войти</button>
+      <button class="btn btn-primary" data-open="register" data-register>Регистрация</button>
+      <button class="btn btn-danger" data-logout style="display:none">Выйти</button>
+    </div>
+  </div>
+</header>
+
+    <main>
+      
+<section class="section" style="padding-top:26px">
+  <div class="container">
+    <div class="page-banner">
+      <div>
+        <div class="breadcrumbs"><a href="index.html">Главная</a> / <span>Подработка</span></div>
+        <h1>Подработка</h1>
+        <p>Подработки, стажировки и первый профессиональный опыт внутри студенческой среды.</p>
+      </div>
+      <img class="mini-mascot" src="assets/mascot.png" alt="Маскот hihi">
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="filters">
+      <div class="control">⌕ <input id="jobsSearch" type="search" placeholder="Поиск по разделу"></div>
+      <div class="control">↕
+        <select id="jobsSort">
+          <option value="default">Сортировка</option>
+          <option value="rating">По рейтингу</option>
+          <option value="priceAsc">Сначала дешевле</option>
+          <option value="priceDesc">Сначала дороже</option>
+        </select>
+      </div>
+      
+    </div>
+    <div class="grid-3" id="jobsGrid"></div>
+  </div>
+</section>
+
+    </main>
+    
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><div>hihi<small></small></div></a>
+        <p style="margin:12px 0 6px">Платформа для учёбы и студенческой работы внутри вашего вуза.</p>
+        <p style="margin:0">Избранное: <strong data-fav-count>0</strong></p>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="tutors.html">Репетиторы</a></li>
+          <li><a href="orders.html">Заказы</a></li>
+          <li><a href="materials.html">Материалы</a></li>
+          <li><a href="exams.html">Экзамены</a></li>
+          <li><a href="jobs.html">Подработка</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="about.html">Как это работает</a></li>
+          <li><a href="about.html#requirements">Безопасность</a></li>
+          <li><a href="about.html#team">Команда</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Функции</h4>
+        <ul>
+          <li>Поиск и фильтры</li>
+          <li>Избранное</li>
+          <li>Размещение заказов</li>
+          <li>Демо-авторизация</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Подписка</h4>
+        <form class="subscribe subscribe-form">
+          <input type="email" placeholder="Ваш e-mail" required>
+          <button class="btn btn-primary" type="submit">→</button>
+        </form>
+        <div class="notice"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hihi.ru — Все права защищены</span>
+      <span>Учебный сайт readable gradient</span>
+    </div>
+  </div>
+</footer>
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">hihi</h3>
+      <button class="close-btn" id="modalClose">×</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+<script>document.querySelectorAll('.nav a[data-page="'+document.body.dataset.page+'"]').forEach(a=>a.classList.add('active'));</script>
+
+  </div>
+</body>
+</html>

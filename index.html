@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hihi — главная</title>
+  <meta name="description" content="hihi — учебный маркетплейс для студентов: репетиторы, материалы, экзамены, услуги и подработка.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="page-shell">
+    
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="hihi home"><div>hihi<small></small></div></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="tutors.html" data-page="tutors">Репетиторы</a>
+      <a href="orders.html" data-page="orders">Заказы</a>
+      <a href="materials.html" data-page="materials">Материалы</a>
+      <a href="exams.html" data-page="exams">Экзамены</a>
+      <a href="jobs.html" data-page="jobs">Подработка</a>
+      <a href="about.html" data-page="about">О платформе</a>
+    </nav>
+    <div class="header-actions">
+      <span class="user-pill" data-user-pill></span>
+      <button class="btn btn-soft" data-open="login" data-login>Войти</button>
+      <button class="btn btn-primary" data-open="register" data-register>Регистрация</button>
+      <button class="btn btn-danger" data-logout style="display:none">Выйти</button>
+    </div>
+  </div>
+</header>
+
+    <main>
+
+<section class="v7-hero">
+  <div class="container">
+    <div class="v7-hero-card">
+      <div class="v7-hero-glow v7-glow-one"></div>
+      <div class="v7-hero-glow v7-glow-two"></div>
+
+      <div class="v7-copy">
+        <div class="v7-kicker">
+          <span></span>
+          Университетская платформа hihi
+        </div>
+
+        <h1>Найди помощь в учёбе, заказ или подработку внутри своего вуза</h1>
+        <p>hihi объединяет студентов, преподавателей и исполнителей: репетиторы, конспекты, подготовка к экзаменам, услуги и безопасные сделки в одной экосистеме.</p>
+
+        <form class="v7-search" id="heroSearchForm">
+          <div class="v7-search-main">
+            <span class="v7-search-icon">⌕</span>
+            <input id="heroSearch" type="search" placeholder="Репетитор, презентация, конспекты, экзамен..." />
+            <button class="v7-search-btn" type="submit">Найти</button>
+          </div>
+
+          <div class="v7-chips">
+            <button type="button" class="chip active" data-filter="all">Все</button>
+            <button type="button" class="chip" data-filter="tutor">Репетиторы</button>
+            <button type="button" class="chip" data-filter="material">Материалы</button>
+            <button type="button" class="chip" data-filter="service">Услуги</button>
+            <button type="button" class="chip" data-filter="job">Подработка</button>
+            <button type="button" class="chip" data-filter="secure">Безопасная сделка</button>
+          </div>
+        </form>
+
+        <div class="v7-hero-actions">
+          <button class="btn btn-primary" type="button" data-open="createOrder">Разместить заказ</button>
+          <a class="v7-link-btn" href="about.html">Как работает платформа →</a>
+        </div>
+      </div>
+
+      <div class="v7-visual">
+        <div class="v7-mascot-card">
+          <img src="assets/mascot.png" class="v7-mascot" alt="Маскот hihi">
+        </div>
+
+        <div class="v7-floating v7-floating-top">
+          <strong>4.9 ★</strong>
+          <span>средняя оценка</span>
+        </div>
+
+        <div class="v7-floating v7-floating-bottom">
+          <strong>200+</strong>
+          <span>проверенных исполнителей</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="v7-stats">
+      <article>
+        <strong>3000+</strong>
+        <span>активных пользователей</span>
+      </article>
+      <article>
+        <strong>1500+</strong>
+        <span>размещённых заказов</span>
+      </article>
+      <article>
+        <strong>200+</strong>
+        <span>проверенных исполнителей</span>
+      </article>
+      <article>
+        <strong>24/7</strong>
+        <span>безопасная среда</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section v7-services-section">
+  <div class="container">
+    <div class="v7-section-head">
+      <div>
+        <span>Разделы платформы</span>
+        <h2>Всё нужное студенту — в одном интерфейсе</h2>
+      </div>
+      <p>Разделы работают как отдельные страницы, но главная помогает быстро понять, куда перейти.</p>
+    </div>
+
+    <div class="v7-bento">
+      <a class="v7-bento-card v7-bento-large" href="tutors.html">
+        <div class="service-icon">🎓</div>
+        <h3>Репетиторы под конкретный вуз</h3>
+        <p>Поиск по предмету, рейтингу, формату занятий и особенностям преподавателя.</p>
+        <span>Найти репетитора →</span>
+      </a>
+
+      <a class="v7-bento-card" href="materials.html">
+        <div class="service-icon">📄</div>
+        <h3>Материалы</h3>
+        <p>Конспекты, методички и шпаргалки.</p>
+        <span>Открыть →</span>
+      </a>
+
+      <a class="v7-bento-card" href="exams.html">
+        <div class="service-icon">🎯</div>
+        <h3>Экзамены</h3>
+        <p>Билеты, чек-листы и типовые задания.</p>
+        <span>Готовиться →</span>
+      </a>
+
+      <a class="v7-bento-card" href="orders.html">
+        <div class="service-icon">💼</div>
+        <h3>Студенческие услуги</h3>
+        <p>Презентации, дизайн, монтаж, задачи.</p>
+        <span>Найти →</span>
+      </a>
+
+      <a class="v7-bento-card" href="jobs.html">
+        <div class="service-icon">👛</div>
+        <h3>Подработка</h3>
+        <p>Первые заказы и портфолио внутри вуза.</p>
+        <span>Смотреть →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section v7-how-section">
+  <div class="container">
+    <div class="v7-section-head">
+      <div>
+        <span>Сценарий пользователя</span>
+        <h2>Как это работает</h2>
+      </div>
+      <p>Простая логика маркетплейса: найти, договориться, безопасно выполнить заказ.</p>
+    </div>
+
+    <div class="v7-steps">
+      <article>
+        <b>01</b>
+        <h3>Ищите по задаче</h3>
+        <p>Введите запрос или выберите раздел: репетиторы, материалы, экзамены, услуги или подработка.</p>
+      </article>
+      <article>
+        <b>02</b>
+        <h3>Сравнивайте варианты</h3>
+        <p>Смотрите рейтинг, отзывы, стоимость, профиль исполнителя и описание предложения.</p>
+      </article>
+      <article>
+        <b>03</b>
+        <h3>Работайте безопасно</h3>
+        <p>Платформа использует верификацию, модерацию объявлений и безопасную сделку.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="v7-section-head">
+      <div>
+        <span>Маркетплейс</span>
+        <h2>Популярные предложения</h2>
+      </div>
+      <a class="v7-link-btn v7-dark-link" href="orders.html">Смотреть все →</a>
+    </div>
+
+    <div class="grid-4 v7-offers-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="v7-section-head">
+      <div>
+        <span>Поиск</span>
+        <h2>Результаты поиска</h2>
+      </div>
+      <p>Карточки появятся здесь после поиска через форму на первом экране.</p>
+    </div>
+
+    <div class="grid-3" id="heroResults"></div>
+  </div>
+</section>
+
+<section class="section v7-trust-section">
+  <div class="container">
+    <div class="v7-trust-card">
+      <div>
+        <span>Почему hihi</span>
+        <h2>Локальная среда, где студентам проще доверять друг другу</h2>
+        <p>hihi делает внутренний рынок помощи и подработок прозрачнее: пользователи проходят проверку, объявления модерируются, а рейтинг помогает принимать решения.</p>
+      </div>
+
+      <div class="v7-trust-grid">
+        <article>
+          <strong>📧</strong>
+          <h3>Почта вуза</h3>
+          <p>Верификация через университетскую почту.</p>
+        </article>
+        <article>
+          <strong>🔒</strong>
+          <h3>Безопасная сделка</h3>
+          <p>Средства резервируются до подтверждения.</p>
+        </article>
+        <article>
+          <strong>⭐</strong>
+          <h3>Рейтинг</h3>
+          <p>Отзывы помогают выбрать исполнителя.</p>
+        </article>
+        <article>
+          <strong>🛡</strong>
+          <h3>Модерация</h3>
+          <p>Контроль объявлений и учебных материалов.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section v7-cta-section">
+  <div class="container">
+    <div class="v7-cta">
+      <div>
+        <h2>Готовы попробовать hihi?</h2>
+        <p>Разместите первый заказ или найдите помощь в учёбе за пару кликов.</p>
+      </div>
+      <div class="v7-cta-actions">
+        <button class="btn btn-primary" type="button" data-open="createOrder">Разместить заказ</button>
+        <a class="v7-link-btn" href="tutors.html">Найти репетитора →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+    
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><div>hihi<small></small></div></a>
+        <p style="margin:12px 0 6px">Платформа для учёбы и студенческой работы внутри вашего вуза.</p>
+        <p style="margin:0">Избранное: <strong data-fav-count>0</strong></p>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="tutors.html">Репетиторы</a></li>
+          <li><a href="orders.html">Заказы</a></li>
+          <li><a href="materials.html">Материалы</a></li>
+          <li><a href="exams.html">Экзамены</a></li>
+          <li><a href="jobs.html">Подработка</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="about.html">Как это работает</a></li>
+          <li><a href="about.html#requirements">Безопасность</a></li>
+          <li><a href="about.html#team">Команда</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Функции</h4>
+        <ul>
+          <li>Поиск и фильтры</li>
+          <li>Избранное</li>
+          <li>Размещение заказов</li>
+          <li>Демо-авторизация</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Подписка</h4>
+        <form class="subscribe subscribe-form">
+          <input type="email" placeholder="Ваш e-mail" required>
+          <button class="btn btn-primary" type="submit">→</button>
+        </form>
+        <div class="notice"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hihi.ru — Все права защищены</span>
+      <span>Учебный сайт readable gradient</span>
+    </div>
+  </div>
+</footer>
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">hihi</h3>
+      <button class="close-btn" id="modalClose">×</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+<script>document.querySelectorAll('.nav a[data-page="'+document.body.dataset.page+'"]').forEach(a=>a.classList.add('active'));</script>
+
+  </div>
+</body>
+</html>
